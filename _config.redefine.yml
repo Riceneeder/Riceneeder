@@ -13,7 +13,7 @@ info:
   # Site title
   title: Riceneeder's Blog
   # Site subtitle
-  subtitle: 白天研究生、晚上研究死
+  subtitle: 白天做实验、晚上研究死
   # Author name
   author: Riceneeder
   # Site URL
@@ -25,11 +25,11 @@ info:
 # Docs: https://redefine-docs.ohevan.com/basic/defaults
 defaults:
   # Favicon
-  favicon: http://q1.qlogo.cn/g?b=qq&nk=845541909&s=640
+  favicon: https://q1.qlogo.cn/g?b=qq&nk=845541909&s=640
   # Site logo
-  logo: http://q1.qlogo.cn/g?b=qq&nk=845541909&s=640
+  logo: https://q1.qlogo.cn/g?b=qq&nk=845541909&s=640
   # Site avatar
-  avatar: http://q1.qlogo.cn/g?b=qq&nk=845541909&s=640
+  avatar: https://q1.qlogo.cn/g?b=qq&nk=845541909&s=640
 # IMAGE CONFIGURATION <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 
@@ -99,8 +99,8 @@ global:
   # Whether to enable open graph
   open_graph:
     enable: true
-    image: http://q1.qlogo.cn/g?b=qq&nk=845541909&s=640  # default og:image
-    description: 白天研究生、晚上研究死
+    image: https://q1.qlogo.cn/g?b=qq&nk=845541909&s=640  # default og:image
+    description: 白天做实验、晚上研究死
   # Google Analytics
   google_analytics:
     enable: false # Whether to enable Google Analytics

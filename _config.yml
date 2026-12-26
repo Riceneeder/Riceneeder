@@ -4,11 +4,11 @@
 
 # Site
 title: Riceneeder
-avatar: http://q1.qlogo.cn/g?b=qq&nk=845541909&s=640
-subtitle: '白天研究生、晚上研究死'
+avatar: https://q1.qlogo.cn/g?b=qq&nk=845541909&s=640
+subtitle: '白天做实验、晚上研究死'
 description:  '吃、喝、玩、乐'
 keywords: Riceneeder,blog,中药学,JavaScript,typescript,博客,前端,技术,学习,分享,生活,随笔,日常,成都中医药大学
-author: 梵高先生
+author: Riceneeder
 language: zh-CN
 timezone:
   Asia/Shanghai

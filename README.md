@@ -1,4 +1,4 @@
-<img align="right" height="200" src="http://q1.qlogo.cn/g?b=qq&nk=845541909&s=640"  />
+<img align="right" height="200" src="https://q1.qlogo.cn/g?b=qq&nk=845541909&s=640"  />
 
 ###
 
@@ -26,7 +26,7 @@
 
 ###
 
-<h6 align="left">I am a master's student currently studying at the School of Pharmacy, Chengdu University of Traditional Chinese Medicine. My research focuses on the development and application of traditional Chinese medicine varieties, quality, and resources</h6>
+<h6 align="left">I'm an in vitro DMPK researcher at Pharmaron Beijing, with a master's degree from the School of Pharmacy, Chengdu University of Traditional Chinese Medicine. My research background is in the development and application of traditional Chinese medicine varieties, quality, and resources; coding is a hobby</h6>
 
 ###
 

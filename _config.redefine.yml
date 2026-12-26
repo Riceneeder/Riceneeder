@@ -25,11 +25,11 @@ info:
 # Docs: https://redefine-docs.ohevan.com/basic/defaults
 defaults:
   # Favicon
-  favicon: https://q1.qlogo.cn/g?b=qq&nk=845541909&s=640
+  favicon: /images/avatar.svg
   # Site logo
-  logo: https://q1.qlogo.cn/g?b=qq&nk=845541909&s=640
+  logo: /images/avatar.svg
   # Site avatar
-  avatar: https://q1.qlogo.cn/g?b=qq&nk=845541909&s=640
+  avatar: /images/avatar.svg
 # IMAGE CONFIGURATION <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<< end
 
 
@@ -99,7 +99,7 @@ global:
   # Whether to enable open graph
   open_graph:
     enable: true
-    image: https://q1.qlogo.cn/g?b=qq&nk=845541909&s=640  # default og:image
+    image: /images/avatar.svg  # default og:image
     description: 白天做实验、晚上研究死
   # Google Analytics
   google_analytics:
